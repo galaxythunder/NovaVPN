@@ -51,5 +51,4 @@ Remove-Item -Path $TempInstaller -Force -ErrorAction SilentlyContinue
 
 Write-Host ""
 Write-Host " NovaVPN installed successfully!" -ForegroundColor Green
-Write-Host " Registered in Control Panel -> Programs & Features." -ForegroundColor Green
 Write-Host " You can launch NovaVPN from your Start Menu." -ForegroundColor Green
